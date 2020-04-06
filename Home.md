@@ -2,7 +2,8 @@ Custom keybindings for quick window manipulation (including manual tiling, kind 
 
 **`Mod4`** refers to the "windows key".
 
-**`Move/resize`**: [keybindings + code](https://github.com/I-LeCorbeau/Openbox-install/wiki/Move-&-Resize)  
+**`Move`**: [keybindings + code](https://github.com/I-LeCorbeau/Openbox-install/wiki/Move)  
+**`Resize`**: [keybindings + code](https://github.com/I-LeCorbeau/Openbox-install/wiki/Resize)  
 **`"Tiling/Snapping"`**: [keybindings + code](https://github.com/I-LeCorbeau/Openbox-install/wiki/Tiling-&-Snapping)
 
 
