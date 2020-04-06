@@ -2,7 +2,6 @@ Default keyboard shortcuts:
 
 **`Alt + Left,Right,Up,Down`**: move window in corresponding direction
 
-**`code`**:
 ```xml 
     <!-- Move/Resize with keyboard -->
     <keybind key="A-Left">
